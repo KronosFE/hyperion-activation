@@ -23,7 +23,7 @@ only: material composition + neutron flux + activation inventory + waste class +
 ## 2. Materials — the qualified low-activation alloy (per element, per component)
 
 A single **Cr–Ti–V–W** refractory high-entropy backbone, deliberately **tantalum-, rhenium-,
-copper- and molybdenum-free** (Kronos design study, DOI 10.5281/zenodo.22645891). Compositions are
+copper- and molybdenum-free** (Kronos design study, DOI 10.5281/zenodo.24546866). Compositions are
 atomic fractions of the SQS cell:
 
 | Component | Alloy | Cr | Ti | V | W | density |
@@ -126,5 +126,17 @@ workstation CPU (no cluster, no GPU); the shutdown-dose back-end is post-process
 inventories and completes in seconds.
 
 Nuclear data: transport + depletion on **ENDF/B-VIII.0** (full HDF5 library + full depletion chain).
+
+## 7. Related papers
+
+This package accompanies papers in the Kronos Fusion Energy December 2026 Edition ([10.5281/zenodo.24852053](https://doi.org/10.5281/zenodo.24852053)):
+
+| # | Paper | DOI |
+|---|---|---|
+| 2.28 | Neutron Streaming, Duct and Port Penetrations, and Occupational Dose Around a 14 MeV Compact Spherical-Tokamak Breeder | [10.5281/zenodo.24546835](https://doi.org/10.5281/zenodo.24546835) |
+| 2.29 | Component Activation, Waste-Class Routing, and Decommissioning of a Low-Activation Compact Spherical-Tokamak Breeder: No Long-Lived Activity Above Clearance-Relevant Levels | [10.5281/zenodo.24546836](https://doi.org/10.5281/zenodo.24546836) |
+| 2.36 | A Neutronics and Activation Digital Twin with Rigorous-Two-Step Shutdown-Dose Mapping for a Compact Spherical-Tokamak Breeder | [10.5281/zenodo.24546851](https://doi.org/10.5281/zenodo.24546851) |
+| 2.48 | A Tantalum- and Rhenium-Free Low-Activation Alloy Family for First Wall, Divertor and Direct-Energy-Converter Electrodes: A First-Principles Formation-Energy Study (the alloy composition used here) | [10.5281/zenodo.24546866](https://doi.org/10.5281/zenodo.24546866) |
+| 2.111 | An Activation-Product Catalogue of First-Wall and Structural Materials under 14 MeV Loading | [10.5281/zenodo.24613590](https://doi.org/10.5281/zenodo.24613590) |
 
 *© 2026 Kronos Fusion Energy · released for DD cross-check. Physics only — no BOM, CAD, supplier or IP.*

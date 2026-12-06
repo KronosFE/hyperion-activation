@@ -3,7 +3,7 @@
   "meta": {
     "title": "HYPERION breeder — first wall / blanket / divertor activation & waste class",
     "machine": "HYPERION spherical-tokamak breeder (D-T)",
-    "alloy_design": "Cr-Ti-V-W low-activation family (Ta-, Re-, Cu-, Mo-free); DOI 10.5281/zenodo.22645891",
+    "alloy_design": "Cr-Ti-V-W low-activation family (Ta-, Re-, Cu-, Mo-free); DOI 10.5281/zenodo.24546866",
     "date": "2026-09-15"
   },
   "normalization": {

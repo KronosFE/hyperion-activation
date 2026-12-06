@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "HYPERION Breeder: Activation and Shutdown-Dose (OpenMC R2S)"
+type: software
+authors:
+  - name: "Kronos Fusion Energy"
+license: Apache-2.0
+repository-code: "https://github.com/KronosFE/hyperion-activation"
+url: "https://www.kronosfusionenergy.com"
+keywords:
+  - "fusion energy"
+  - "spherical tokamak"
+  - "neutron activation"
+  - "waste classification"
+  - "shutdown dose"
+  - "OpenMC"
+references:
+  - type: generic
+    title: "Kronos Fusion Energy, December 2026 Edition"
+    authors:
+      - family-names: Ford
+        given-names: "P. I."
+        orcid: "https://orcid.org/0000-0003-0395-1752"
+    doi: "10.5281/zenodo.24852053"
+  - type: article
+    title: "A Tantalum- and Rhenium-Free Low-Activation Alloy Family for First Wall, Divertor and Direct-Energy-Converter Electrodes: A First-Principles Formation-Energy Study"
+    authors:
+      - family-names: Ford
+        given-names: "P. I."
+        orcid: "https://orcid.org/0000-0003-0395-1752"
+    doi: "10.5281/zenodo.24546866"
