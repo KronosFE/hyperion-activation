@@ -139,4 +139,11 @@ This package accompanies papers in the Kronos Fusion Energy December 2026 Editio
 | 2.48 | A Tantalum- and Rhenium-Free Low-Activation Alloy Family for First Wall, Divertor and Direct-Energy-Converter Electrodes: A First-Principles Formation-Energy Study (the alloy composition used here) | [10.5281/zenodo.24546866](https://doi.org/10.5281/zenodo.24546866) |
 | 2.111 | An Activation-Product Catalogue of First-Wall and Structural Materials under 14 MeV Loading | [10.5281/zenodo.24613590](https://doi.org/10.5281/zenodo.24613590) |
 
+Each of these activation papers also has its own repository under KronosFE, with its PDF, data and code package:
+
+- [KFE-035 — Neutron Streaming, Duct & Port Penetrations, Occupational Dose](https://github.com/KronosFE/KFE-035-neutron-streaming-and-occupational-dose)
+- [KFE-036 — Component Activation, Waste-Class Routing & Decommissioning](https://github.com/KronosFE/KFE-036-activation-waste-and-decommissioning)
+- [KFE-043 — Neutronics & Activation Digital Twin](https://github.com/KronosFE/KFE-043-neutronics-activation-twin)
+- [KFE-118 — Activation-Product Catalogue of First-Wall & Structural Materials](https://github.com/KronosFE/KFE-118-activation-product-catalogue-first-wall)
+
 *© 2026 Kronos Fusion Energy · released for DD cross-check. Physics only — no BOM, CAD, supplier or IP.*
